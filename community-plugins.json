@@ -36860,5 +36860,12 @@
     "author": "Leandro Voltolino",
     "description": "A floating, Capacities-style table of contents with a minimap on the edge, active-heading tracking, click-to-scroll and document stats. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "xupisco/obisidian-suble-toc"
+  },
+  {
+    "id": "towrite-open-questions",
+    "name": "ToWrite Open Questions",
+    "author": "Rick",
+    "description": "Track ToThink and ToWrite annotations beside notes and PDF passages, with local JSON/API exports for dashboards and small screens.",
+    "repo": "GitMorRic/towrite-open-questions"
   }
 ]
